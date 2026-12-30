@@ -1,3 +1,5 @@
+<img align="right" width="180" src="avatar.png" alt="Kayode Akinrinade" />
+
 # Kayode Akinrinade
 
 > Cybersecurity professional building private, self-hosted AI at home.
